@@ -2,7 +2,7 @@
 This repository contains R code for the manuscript "Regression-based Modeling of Spearman's Rho for Longitudinal Metabolomics and Mental Wellness in Breast Cancer Patients"
 
 There are two parts to this repository
-1. simulations: \ 
+1. simulations: \
    The simulations folder contains the code for the simulation study under settings:
    (1) complete longitudinal data (3 timepoints) with no time trend 
    (2) complete longitudinal complete data (3 timepoints) with linear time trend 
