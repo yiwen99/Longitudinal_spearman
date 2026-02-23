@@ -1,6 +1,8 @@
 # Longitudinal_spearman
-This repository contains R code for the manuscript "Regression-based Modeling of Spearman's Rho for Longitudinal Metabolomics and Mental Wellness in Breast Cancer Patients"
+### Repository Overview
+This repository contains R code for the manuscript "Regression-based Modeling of Spearman's Rho for Longitudinal Metabolomics and Mental Wellness in Breast Cancer Patients." This manuscript develops a regression framework for modeling Spearman's Rho in longitudinal settings. The proposed method enables modeling of time-varying correlations across multiple timepoints while adjusting for potential covariates, allowing inferences on temporal changes in the correlation structure and on the associations between explanatory variables and the correlation measure. 
 
+### Repository Structure
 There are two parts to this repository
 1. simulations: \
    The simulations folder contains the code for the simulation study under settings:
